@@ -16,7 +16,7 @@
 
 
 ### Forks:
-- [server-HELPER](https://github.com/RuslOFFICIAL/server-HELPER) (Linux, Windows) ![Archived](https://img.shields.io/badge/archived-d97706?logo=github&logoColor=white) [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)](https://github.com/search?q=repo%3ARuslOFFICIAL%2Fserver-HELPER++language%3APython&type=code) 
+- [server-HELPER](https://github.com/RuslOFFICIAL/server-HELPER) (Linux, Windows) [![Archived](https://img.shields.io/badge/archived-d97706?logo=github&logoColor=white)](https://github.com/RuslOFFICIAL/server-HELPER) [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)](https://github.com/search?q=repo%3ARuslOFFICIAL%2Fserver-HELPER++language%3APython&type=code) 
 
 -----
 
