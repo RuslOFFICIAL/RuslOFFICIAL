@@ -43,5 +43,5 @@
 - [x] **mcpack** + 3.1.0
 - [x] **Narrator** + 13.4.1
 - [x] **Numbers** + 7.0.1
-- [ ] **WUPMC**
-### Plans last updated: 2026.12.21 17:41 UTC
+- [x] **WUPMC** + 9.8-7.8-0
+### Plans last updated: 2026.12.21 8:41 UTC
