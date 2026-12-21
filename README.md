@@ -40,8 +40,8 @@
 ### Bug fixes are done for:
 - [x] **DUU**
 - [x] **Git-Scripts**
-- [ ] **mcpack**
+- [x] **mcpack**
 - [ ] **Narrator**
 - [ ] **Numbers**
 - [ ] **WUPMC**
-### Plans last updated: 2026.12.21 13:50 UTC
+### Plans last updated: 2026.12.21 16:19 UTC
