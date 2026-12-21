@@ -16,7 +16,7 @@
 
 
 ### Collaborations:
-- [server-HELPER](https://github.com/RuslOFFICIAL/server-HELPER) (Linux, Windows) [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)](https://github.com/search?q=repo%3ARuslOFFICIAL%2Fserver-HELPER++language%3APython&type=code) 
+- [server-HELPER](https://github.com/ie550vxs/server-HELPER) (Linux, Windows) [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)](https://github.com/search?q=repo%3Aie550vxs%2Fserver-HELPER++language%3APython&type=code) 
 
 -----
 
