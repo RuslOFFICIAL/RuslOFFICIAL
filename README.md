@@ -38,10 +38,10 @@
 
 ## Plans
 ### Bug fixes are done for:
-- [x] **DUU**
-- [x] **Git-Scripts**
-- [x] **mcpack**
-- [x] **Narrator**
-- [ ] **Numbers**
+- [x] **DUU** + 7.8.0
+- [x] **Git-Scripts** + 12.2.0
+- [x] **mcpack** + 3.1.0
+- [x] **Narrator** + 13.4.1
+- [x] **Numbers** + 7.0.1
 - [ ] **WUPMC**
-### Plans last updated: 2026.12.21 16:46 UTC
+### Plans last updated: 2026.12.21 17:41 UTC
