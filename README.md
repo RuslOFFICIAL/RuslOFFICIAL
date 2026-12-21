@@ -36,12 +36,12 @@
 	<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=RuslOFFICIAL&theme=dark&layout=compact&langs_count=7&v=1" />
 </picture>
 
-## Current Focus
-### Bug fixes for:
+## Plans
+### Bug fixes are done for:
 - [x] **DUU**
 - [x] **Git-Scripts**
 - [ ] **mcpack**
 - [ ] **Narrator**
 - [ ] **Numbers**
 - [ ] **WUPMC**
-### Last time updated: 2026.12.21 13:47 UTC
+### Last time updated: 2026.12.21 13:50 UTC
