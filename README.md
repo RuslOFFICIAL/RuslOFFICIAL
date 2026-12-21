@@ -41,7 +41,7 @@
 - [x] **DUU**
 - [x] **Git-Scripts**
 - [x] **mcpack**
-- [ ] **Narrator**
+- [x] **Narrator**
 - [ ] **Numbers**
 - [ ] **WUPMC**
-### Plans last updated: 2026.12.21 16:19 UTC
+### Plans last updated: 2026.12.21 16:46 UTC
