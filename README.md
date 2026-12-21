@@ -15,8 +15,8 @@
 
 
 
-### Forks:
-- [server-HELPER](https://github.com/RuslOFFICIAL/server-HELPER) (Linux, Windows) [![Archived](https://img.shields.io/badge/archived-d97706?logo=github&logoColor=white)](https://github.com/RuslOFFICIAL/server-HELPER) [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)](https://github.com/search?q=repo%3ARuslOFFICIAL%2Fserver-HELPER++language%3APython&type=code) 
+### Collaborations:
+- [server-HELPER](https://github.com/RuslOFFICIAL/server-HELPER) (Linux, Windows) [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)](https://github.com/search?q=repo%3ARuslOFFICIAL%2Fserver-HELPER++language%3APython&type=code) 
 
 -----
 
@@ -44,4 +44,5 @@
 - [x] **Narrator** + 13.4.1
 - [x] **Numbers** + 7.0.1
 - [x] **WUPMC** + 9.8-7.8-0
-### Plans last updated: 2026.12.21 18:38 UTC
+- [ ] **server-HELPER**
+### Plans last updated: 2026.12.21 18:43 UTC
