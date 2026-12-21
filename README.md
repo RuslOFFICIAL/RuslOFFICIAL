@@ -44,5 +44,5 @@
 - [x] **Narrator** + 13.4.1
 - [x] **Numbers** + 7.0.1
 - [x] **WUPMC** + 9.8-7.8-0
-- [ ] **server-HELPER**
-### Plans last updated: 2026.12.21 18:43 UTC
+- [x] **server-HELPER**
+### Plans last updated: 2026.12.21 19:14 UTC
