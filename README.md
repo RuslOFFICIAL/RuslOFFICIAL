@@ -39,6 +39,6 @@
 
 ## Plans
 ### Bug fixes are done for:
-- [ ] **Narrator**: Add timestamp before `Start` and `End` `of the session` in `run.sh`.
+- [ ] **Narrator**: Add timestamp before `Start` and `End` `of the session` in `run.sh`. (for later, not critical)
 
-### Plans last updated: 2026.12.25 14:44 UTC
+### Plans last updated: 2026.12.25 14:52 UTC
