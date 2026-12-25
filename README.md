@@ -39,11 +39,6 @@
 
 ## Plans
 ### Bug fixes are done for:
-- [x] **DUU** + 7.8.0
-- [x] **Git-Scripts** + 12.2.0
-- [x] **mcpack** + 3.1.0
-- [x] **Narrator** + 13.4.1
-- [x] **Numbers** + 7.0.1
-- [x] **WUPMC** + 9.8-7.8-0
-- [x] **server-HELPER**
+- [ ] **Narrator**: Add timestamp before `Start` and `End` `of the session` in `run.sh`.
+
 ### Plans last updated: 2026.12.21 19:14 UTC
