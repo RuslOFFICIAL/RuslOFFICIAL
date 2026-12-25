@@ -40,5 +40,6 @@
 ## Plans
 
 - [ ] **Narrator**: Add timestamp before `Start` and `End` `of the session` in `run.sh`. (for later, not critical)
+- [ ] Update **`README.md`** texts with file names (`[CHANGELOG.md]` -> `[changelog]`). (will be done after or while the **Narrator** point)
 
-### Plans last updated: 2026.12.25 14:52 UTC
+### Plans last updated: 2026.12.25 20:15 UTC
